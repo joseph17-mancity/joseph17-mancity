@@ -1,8 +1,8 @@
 # Hey, It's Joseph 
 
-🧠 Business Information Technology Student at University of Johannesburg<br />
-💻📍 Founder of WhiteCollar and KeyCanvas<br />
-👾 Fullstack developer | Graphics Designer: Develop Websites, apps keeping up with new innovations<br />
+🧠 Business Information Technology Graduate at the University of Johannesburg<br />
+💻📍 Founder of Everyone's A Star Foundation<br />
+👾 Fullstack developer, Develop Websites, apps keeping up with new innovations<br />
    Check out updates on my Instagram on [Instagram](https://www.instagram.com/josephsicobirchkayombo/) <br />
 
    
